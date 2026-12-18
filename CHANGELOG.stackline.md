@@ -1,5 +1,11 @@
 # Stackline changelog
 
+## 1.0.6 - 2026-12-18
+
+- Development and build dependencies moved to fixed releases: `css-what` 8.1.0 (CVE-2026-141401).
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 4).
+
 ## 1.0.5 - 2026-11-04
 
 - Make npm select the Stackline README by giving upstream documentation a distinct filename.

@@ -10,9 +10,17 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/emojis-list/)** | **[npm](https://www.npmjs.com/package/@stackline/emojis-list)** | **[Issues](https://github.com/alexandroit/stackline-emojis-list/issues)** | **[Repository](https://github.com/alexandroit/stackline-emojis-list)**
 
-**Current package version:** `1.0.5`
+**Current package version:** `1.0.6`
 
 ---
+
+## What's new in 1.0.6
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- Development and build dependencies moved to fixed releases: `css-what` 8.1.0 (CVE-2026-141401).
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 4).
 
 ## Why this package?
 
@@ -22,7 +30,7 @@
 
 | Item | Value |
 | :--- | :--- |
-| Package | `@stackline/emojis-list@1.0.5` |
+| Package | `@stackline/emojis-list@1.0.6` |
 | API target | `emojis-list@3.0.0` |
 | Supported Node.js | `>= 4` |
 | License | `MIT` |
